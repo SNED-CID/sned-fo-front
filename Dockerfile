@@ -12,7 +12,7 @@ COPY . .
 RUN npm run build -- --configuration=production
 
 # Stage final : Nginx avec SSL
-FROM nginx:1.30.7-alpine
+FROM nginx:1.30.8-alpine-perl
 
 # Metadata
 LABEL maintainer="SNED Team" \
